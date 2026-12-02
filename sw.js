@@ -1,4 +1,4 @@
-const CACHE = 'my-daily-tracker-v1.1.1';
+const CACHE = 'my-daily-tracker-v1.2.1';
 const ASSETS = [
   './', './index.html', './styles.css', './app.js',
   './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'

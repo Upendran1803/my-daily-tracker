@@ -1,9 +1,13 @@
-# My Daily Tracker — PWA v1.1.1
+# My Daily Tracker — PWA v1.2.1
 
 A personal, offline-first habit tracker inspired by the contribution-grid concept described in Loggd's public article. This is an independent implementation; it does not copy Loggd's source code, branding, assets, or backend.
 
 ## Features
 - Six editable starter habits
+- Edit habit name, icon and daily target
+- Archive habits without losing contribution history
+- Restore archived habits
+- Permanently delete habits and their associated logs with confirmation
 - Daily check-ins with configurable targets (1–4 per day)
 - Overall rolling 365-day contribution heatmap
 - Separate rolling 365-day contribution grid for every habit
