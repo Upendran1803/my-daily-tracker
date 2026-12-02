@@ -1,4 +1,4 @@
-# My Daily Tracker — PWA v1.2.1
+# My Daily Tracker — PWA v1.2.2
 
 A personal, offline-first habit tracker inspired by the contribution-grid concept described in Loggd's public article. This is an independent implementation; it does not copy Loggd's source code, branding, assets, or backend.
 

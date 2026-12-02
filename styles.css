@@ -6,3 +6,9 @@
 
 /* Habit management: archive preserves history; delete is permanent. */
 .archived-section{margin-top:28px}.archived-list{display:grid;gap:8px}.archived-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#121b15;color:#c7d4c9;font-size:13px}.archived-actions{display:flex;gap:7px}.archived-actions .secondary{padding:8px 10px}.habit-form-actions{flex-wrap:wrap;justify-content:flex-start}.habit-form-actions .primary{margin-left:auto}.danger{border-color:#754447;color:#ffb9b9;background:#2a191a}button:focus-visible{outline:2px solid var(--green);outline-offset:2px}@media(max-width:600px){.editbtn{display:block}.archived-row{align-items:flex-start;flex-direction:column}.archived-actions{width:100%}.habit-form-actions .primary{margin-left:auto}}
+
+/* Explicit visibility for habit management actions in edit mode. */
+#archiveHabit, #deleteHabit { align-items:center; justify-content:center; min-height:40px; }
+#archiveHabit[hidden], #deleteHabit[hidden] { display:none !important; }
+#archiveHabit:not([hidden]) { display:inline-flex !important; }
+#deleteHabit:not([hidden]) { display:inline-flex !important; }
