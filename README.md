@@ -1,1 +1,36 @@
-# my-daily-tracker
+# My Daily Tracker — PWA
+
+A personal, offline-first habit tracker inspired by the contribution-grid concept described in Loggd's public article. This is an independent implementation; it does not copy Loggd's source code, branding, assets, or backend.
+
+## Features
+- Six editable starter habits
+- Daily check-ins with configurable targets (1–4 per day)
+- Rolling 365-day contribution heatmap
+- Current and best streaks
+- Monthly completion rate
+- Local browser storage
+- JSON export/import backups
+- PWA manifest and service worker for offline use
+
+## Run locally
+Serve this folder over localhost (service workers require HTTPS or localhost):
+
+```bash
+python -m http.server 8000
+```
+
+Open http://localhost:8000.
+
+## Install on Android
+1. Deploy this folder to a static HTTPS host (GitHub Pages, Netlify, or Cloudflare Pages).
+2. Open the HTTPS site in Chrome on Android.
+3. Open Chrome menu (⋮) → **Install app** or **Add to Home screen**.
+4. Launch from the new home-screen icon. Load once while online so the service worker caches the app.
+
+## Data and backups
+Data is stored in localStorage in the browser profile on that device. It is not synced between devices. Export a JSON backup periodically and import it on a new device. Clearing Chrome site data can erase the local database.
+
+## Notes
+- The contribution grid shows a rolling 365-day window. A check-in shades the date; higher counts shade more strongly.
+- Streaks are secondary; missing a day does not remove prior contribution history.
+- This initial build intentionally avoids accounts, cloud sync, analytics, notifications, and third-party services.
