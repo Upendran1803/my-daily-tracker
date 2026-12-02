@@ -1,4 +1,4 @@
-# My Daily Tracker — PWA
+# My Daily Tracker — PWA v1.1.1
 
 A personal, offline-first habit tracker inspired by the contribution-grid concept described in Loggd's public article. This is an independent implementation; it does not copy Loggd's source code, branding, assets, or backend.
 
@@ -36,3 +36,6 @@ Data is stored in localStorage in the browser profile on that device. It is not 
 - Overall and per-habit contribution grids show a rolling 365-day window. Each habit is shaded independently; partial completion is shown separately from a fully completed daily target.
 - Streaks are secondary; missing a day does not remove prior contribution history.
 - This initial build intentionally avoids accounts, cloud sync, analytics, notifications, and third-party services.
+
+## Updating an installed PWA
+After deploying new files, open the site in Chrome while online, close all open tabs/windows for that site and reopen it. This service worker uses `skipWaiting()` and `clients.claim()` so new versions activate promptly. Do not clear site data; habit records are stored separately in localStorage.
